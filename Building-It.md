@@ -18,7 +18,7 @@ Use **PETG or ASA**, not PLA, because the top of a tube amp gets warm.
 
 `plates/ampservo-plate.3mf` has everything on one MK3S plate: the frame at 40% infill, and four coupler sets and four collars at 100%. It takes about 14 hours and 150 g.
 
-![The finished print on the bed: frame, four collars and twelve coupler pieces](images/print-plate.jpg)
+![The finished print on the bed: frame, four collars and twelve coupler pieces](images/print-on-bed.jpg)
 
 ## 4. Set the heat-set inserts
 

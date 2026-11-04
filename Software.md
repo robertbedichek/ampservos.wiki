@@ -8,10 +8,12 @@ This rig is run by a Linux server, connected directly by USB to an 8-channel Phi
 
 The script's default is the RCC1000, so set `CONTROLLER = "1061"` at the top of the script to match this rig:
 
-| Value | Hardware | Servo power |
-|---|---|---|
-| `"1061"` | 8-motor PhidgetAdvancedServo on USB; used on this rig | Fixed at 5 V |
-| `"RCC1000"` | 16-channel RC servo Phidget on a VINT hub; supported, but not used on this rig | 6 V |
+| Value | Hardware | Board power input | Power to the servos |
+|---|---|---|---|
+| `"1061"` | 8-motor PhidgetAdvancedServo on USB; used on this rig | 6–15 VDC; this rig uses 12 V | 5 V, from the board's regulator |
+| `"RCC1000"` | 16-channel RC servo Phidget on a VINT hub; supported, but not used on this rig | See its spec page | 6 V, set by the script |
+
+Don't run the 1061 from a 5 V supply. That's below its 6 V minimum input.
 
 | Channel | Knob |
 |---|---|
