@@ -2,6 +2,10 @@
 
 Four hobby servos that let a computer set the **Treble, Mid, Bass and Reverb** knobs on a Carr Super Bee guitar amp. The rig sits on the pots' mounting nuts, needs no drilling or changes to the amp, and lifts off without tools.
 
+![The rig on the amp, with four labeled goBILDA servos over the Treble, Mid, Bass and Reverb pots](images/rig-on-amp.jpg)
+
+*The rig on the amp. The other controls keep their original knobs.*
+
 ![The amp's control panel](https://raw.githubusercontent.com/robertbedichek/ampservos/main/docs/amp_panel.jpeg)
 
 ![The frame with four labeled goBILDA servos and a Phidgets 1061 board](images/rig-gobilda-servos.jpg)
@@ -17,7 +21,7 @@ Four hobby servos that let a computer set the **Treble, Mid, Bass and Reverb** k
 | **Middle discs** | Loose pieces that let the servo and pot be slightly out of line |
 | **Servo hubs** | Screw to the servo horns and turn the discs |
 | **Frame** | One printed bridge that holds the four servos and the controller board |
-| **Servos and controller** | Turn the knobs under the control of `ampservos.py` |
+| **Servos and controller** | Turn the knobs under the control of `ampservos.py`, on a Linux server connected by USB to a Phidgets 1061 |
 
 ## Pages
 

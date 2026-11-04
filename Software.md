@@ -4,12 +4,14 @@
 
 ## Controller
 
-Set `CONTROLLER` at the top of the script:
+This rig is run by a Linux server, connected directly by USB to an 8-channel Phidgets 1061. It doesn't use a VINT hub.
+
+The script's default is the RCC1000, so set `CONTROLLER = "1061"` at the top of the script to match this rig:
 
 | Value | Hardware | Servo power |
 |---|---|---|
-| `"RCC1000"` | 16-channel RC servo Phidget on a VINT hub | 6 V |
-| `"1061"` | Older 8-motor PhidgetAdvancedServo on USB | Fixed at 5 V |
+| `"1061"` | 8-motor PhidgetAdvancedServo on USB; used on this rig | Fixed at 5 V |
+| `"RCC1000"` | 16-channel RC servo Phidget on a VINT hub; supported, but not used on this rig | 6 V |
 
 | Channel | Knob |
 |---|---|

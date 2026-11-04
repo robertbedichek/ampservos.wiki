@@ -1,6 +1,6 @@
 # Building It
 
-See the [README's parts list](https://github.com/robertbedichek/ampservos#parts-list) for what to buy.
+See the [README's parts list](https://github.com/robertbedichek/ampservos#parts-list) for what to buy. This rig uses the 1061 listed there as the alternative, so it needs no RCC1000, VINT hub or VINT cable.
 
 ## 1. Measure your amp
 
