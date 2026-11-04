@@ -18,6 +18,8 @@ Use **PETG or ASA**, not PLA, because the top of a tube amp gets warm.
 
 `plates/ampservo-plate.3mf` has everything on one MK3S plate: the frame at 40% infill, and four coupler sets and four collars at 100%. It takes about 14 hours and 150 g.
 
+![The finished print on the bed: frame, four collars and twelve coupler pieces](images/print-plate.jpg)
+
 ## 4. Set the heat-set inserts
 
 | Where | Insert | Quantity |
@@ -43,6 +45,8 @@ Use light heat and pressure. Threading an M3 bolt into the insert while it's sti
 3. Bolt each servo into the frame with four M3 × 8 bolts and washers.
 
 The 25-tooth spline lets a horn sit only in 14.4° steps, so it won't line up exactly. Calibration takes up the difference, but get it as close to matching as you can so the servo's range covers the pot's.
+
+![Four servos bolted into the frame and wired to the controller](images/rig-gobilda-servos.jpg)
 
 ## 7. Mount the controller
 

@@ -8,6 +8,10 @@ The frame has no fasteners holding it to the amp. It rests on four printed colla
 
 Each collar is 23.4 mm across and 6 mm tall. It has a hex socket for the 12.45 mm nut, a recess for the 16 mm washer beneath it, and a small lead-in chamfer. The 24 mm tube bore clears the collars and the 22 mm couplers all the way down, so the frame can lift straight off over them.
 
+![The frame on the amp with two servos fitted, and pot hubs visible through the two empty openings](images/rig-on-amp-fit-check.jpg)
+
+*A fit check on the amp with two stand-in servos. The pot hubs show through the two empty openings.*
+
 ## Spacing
 
 The Reverb pot isn't spaced evenly with the others:

@@ -4,7 +4,9 @@ Four hobby servos that let a computer set the **Treble, Mid, Bass and Reverb** k
 
 ![The amp's control panel](https://raw.githubusercontent.com/robertbedichek/ampservos/main/docs/amp_panel.jpeg)
 
-![The frame with servos and a Phidgets board](https://raw.githubusercontent.com/robertbedichek/ampservos/main/docs/assembly.png)
+![The frame with four labeled goBILDA servos and a Phidgets 1061 board](images/rig-gobilda-servos.jpg)
+
+*The finished frame off the amp, with four goBILDA servos labeled by knob and controller channel.*
 
 ## How it fits together
 
@@ -30,7 +32,7 @@ The [README](https://github.com/robertbedichek/ampservos#readme) has the full pa
 
 ## Status
 
-The full frame, couplers and collars have been printed in PETG, and the rig has been calibrated. The dimensions are measured from one amp, so measure yours before printing anything for a different one.
+The full frame, couplers and collars have been printed in PETG, the goBILDA servos are installed, and the rig has been calibrated. The dimensions are measured from one amp, so measure yours before printing anything for a different one.
 
 ## License
 

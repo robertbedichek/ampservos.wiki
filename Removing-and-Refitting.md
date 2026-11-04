@@ -2,10 +2,6 @@
 
 Gravity and the four nut collars hold the frame on, and the couplers separate by lifting, so you don't need tools.
 
-![The frame lifted off, with the pot hubs and collars left on the amp](https://raw.githubusercontent.com/robertbedichek/ampservos/main/docs/lift_off.png)
-
-*This render is from before the Reverb spacing was widened and the ridge was added, but the way the parts separate is the same.*
-
 ## Removing
 
 1. Run `./ampservos.py --park` to send all the knobs to 5.
